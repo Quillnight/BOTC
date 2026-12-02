@@ -143,9 +143,10 @@
 
 ### Linux
 
+Перейдите в папку со скачанным архивом и подставьте его точное имя вместо `BOTC_<версия>_linux_x64.tar.gz`.
+
 ```sh
-tar xzf BOTC_*_linux_x64.tar.gz
-sh BOTC/start.sh
+tar -xzf "BOTC_<версия>_linux_x64.tar.gz" && sh BOTC/start.sh
 ```
 
 Приложение откроется своим окном, если в системе есть Chrome, Chromium, Edge, Brave или Vivaldi, а без них — вкладкой браузера. Ярлык в меню приложений добавит `sh BOTC/make-shortcut.sh` — папку программы после этого не переносите.
